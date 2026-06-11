@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>bo绘本定制 | 专属儿童绘本</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="sketch-board" id="top">
+        <header class="board-header">
+          <a class="logo-lockup" href="#top" aria-label="bo绘本定制">
+            <img src="./assets/bologo.png" alt="bo绘本定制 logo" />
+            <span>BO工作室故事定制</span>
+          </a>
+        </header>
+
+        <section class="intro-strip" aria-label="服务说明">
+          <p>把孩子的成长、亲子的陪伴、恋人的纪念、宠物的日常，定制成一本温柔的专属绘本。</p>
+          <div class="audience-tags">
+            <span>给孩子：生日 / 入园 / 睡前</span>
+            <span>给家人：旅行 / 陪伴 / 成长</span>
+            <span>给情侣：纪念日 / 告白</span>
+            <span>给宠物：日常 / 陪伴</span>
+          </div>
+        </section>
+
+        <section class="product-row" aria-label="版本与定价">
+          <article class="product-card">
+            <div class="card-top">
+              <span class="card-index">01</span>
+              <h2>电子绘本</h2>
+              <p>手机收藏、朋友圈分享、节日电子礼物。</p>
+            </div>
+            <div class="visual-grid storybook-art">
+              <img src="./assets/电子绘本配图.jpg" alt="电子绘本样例" />
+            </div>
+            <div class="buy-row">
+              <div class="mini-qr" aria-label="电子绘本二维码占位"><span></span></div>
+              <div class="price-copy">
+                <small>电子版</small>
+                <strong><span>¥</span>39</strong>
+              </div>
+              <button class="pay-button" type="button" data-modal-title="电子绘本 ¥39" data-modal-image="./assets/pay-39.jpg" data-modal-note="微信扫码支付 ¥39">扫码支付</button>
+            </div>
+          </article>
+
+          <article class="product-card featured">
+            <div class="card-top">
+              <span class="card-index">02</span>
+              <h2>视频绘本</h2>
+              <p>纪念日留念，表白惊喜，婚礼前场视频。</p>
+            </div>
+            <div class="video-box">
+              <video src="./assets/视频绘本素材.mp4" poster="./assets/hero-storybooks.png" muted loop playsinline preload="metadata" aria-label="视频绘本预览"></video>
+              <button type="button" aria-label="播放视频样例">▶</button>
+            </div>
+            <div class="buy-row">
+              <div class="mini-qr" aria-label="视频绘本二维码占位"><span></span></div>
+              <div class="price-copy">
+                <small>视频版 + 电子版</small>
+                <strong><span>¥</span>69</strong>
+              </div>
+              <button class="pay-button" type="button" data-modal-title="视频绘本 ¥69" data-modal-image="./assets/pay-69.jpg" data-modal-note="微信扫码支付 ¥69">扫码支付</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-top">
+              <span class="card-index">03</span>
+              <h2>实物画册</h2>
+              <p>生日礼物、亲子纪念、情侣纪念更有仪式感。</p>
+            </div>
+            <div class="book-preview">
+              <img src="./assets/实物绘本配图.jpg" alt="实物画册样例" />
+              <div class="page-stack">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="buy-row">
+              <div class="mini-qr" aria-label="实物画册二维码占位"><span></span></div>
+              <div class="price-copy">
+                <small>实物画册 + 电子版</small>
+                <strong><span>¥</span>99</strong>
+              </div>
+              <button class="pay-button" type="button" data-modal-title="实物画册 ¥99" data-modal-image="./assets/pay-99.jpg" data-modal-note="微信扫码支付 ¥99">扫码支付</button>
+            </div>
+          </article>
+        </section>
+
+        <section class="bottom-info-strip" aria-label="品牌 slogan 和服务人群">
+          <strong>每一刻的美好，都值得被画成故事。</strong>
+        </section>
+
+        <footer class="contact-strip" id="contact">
+          <strong>官方联系</strong>
+          <span class="service-links">
+            官方客服：
+            <a href="#" data-modal-title="BO工作室微信" data-modal-image="./assets/wechat-qr.jpg" data-modal-note="扫码添加官方微信">微信</a>
+            <a href="https://xhslink.com/m/9D0pfV4SpMd" target="_blank" rel="noreferrer">小红书</a>
+          </span>
+          <a href="mailto:hello@bo.video">hello@bo.video</a>
+          <a href="https://bo.video" target="_blank" rel="noreferrer">bo.video</a>
+        </footer>
+      </section>
+    </main>
+    <div class="qr-modal" hidden>
+      <div class="qr-modal__backdrop" data-close-modal></div>
+      <section class="qr-modal__panel" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+        <button class="qr-modal__close" type="button" aria-label="关闭弹窗" data-close-modal>×</button>
+        <h2 id="qr-modal-title">扫码支付</h2>
+        <p class="qr-modal__note">微信扫码支付</p>
+        <img class="qr-modal__image" src="" alt="" />
+      </section>
+    </div>
+    <script>
+      document.querySelectorAll(".video-box").forEach((box) => {
+        const video = box.querySelector("video");
+        const button = box.querySelector("button");
+        button.addEventListener("click", () => {
+          if (video.paused) {
+            video.play();
+            box.classList.add("is-playing");
+          } else {
+            video.pause();
+            box.classList.remove("is-playing");
+          }
+        });
+      });
+
+      const modal = document.querySelector(".qr-modal");
+      const modalTitle = modal.querySelector("#qr-modal-title");
+      const modalNote = modal.querySelector(".qr-modal__note");
+      const modalImage = modal.querySelector(".qr-modal__image");
+
+      document.querySelectorAll("[data-modal-image]").forEach((trigger) => {
+        trigger.addEventListener("click", (event) => {
+          event.preventDefault();
+          modalTitle.textContent = trigger.dataset.modalTitle;
+          modalNote.textContent = trigger.dataset.modalNote;
+          modalImage.src = trigger.dataset.modalImage;
+          modalImage.alt = trigger.dataset.modalTitle + "二维码";
+          modal.hidden = false;
+          document.body.classList.add("modal-open");
+        });
+      });
+
+      function closeModal() {
+        modal.hidden = true;
+        modalImage.removeAttribute("src");
+        document.body.classList.remove("modal-open");
+      }
+
+      modal.querySelectorAll("[data-close-modal]").forEach((trigger) => {
+        trigger.addEventListener("click", closeModal);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !modal.hidden) {
+          closeModal();
+        }
+      });
+    </script>
+  </body>
+</html>
